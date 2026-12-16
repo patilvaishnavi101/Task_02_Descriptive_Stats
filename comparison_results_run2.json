@@ -1,0 +1,13 @@
+{
+  "checks": 93786311,
+  "failures": 0,
+  "maximum_absolute_numeric_difference": 1.8044374883174896e-09,
+  "examples": [],
+  "groups_compared": {
+    "by_page_id.jsonl.gz": 4475,
+    "by_page_id_ad_id.jsonl.gz": 246745
+  },
+  "relative_tolerance": 1e-09,
+  "absolute_tolerance": 1e-12,
+  "passed": true
+}
